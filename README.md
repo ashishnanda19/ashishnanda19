@@ -50,6 +50,14 @@ I build scalable backends, real-time systems and LLM-powered products, and ship 
 * **[VectorForge](https://github.com/ashishnanda19/VectorForge)**: vector database built from scratch in C++ with HNSW and a RAG pipeline.
 
 
+> ### Open Source Contribution
+
+**[OpenSRE](https://www.opensre.com/)**: AI SRE agent for incident investigation.
+
+* Fixed a socket leak where storage backends (S3, GCS, Azure, Vercel, Neon) never closed their network clients.
+* Added a `close()` to each backend and wrote 16 regression tests. Merged into the main project.
+
+
 > ### Tech Stack
 
 <p align="left">
