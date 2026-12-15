@@ -21,14 +21,14 @@
 
 <!-- <img src="https://i.ibb.co/FLs3HL9K/giphy.gif" height="30px" width="30px"> -->
 
-**Computer Science Undergraduate** from **India**
-Passionate about crafting seamless digital experiences and exploring modern tech trends.
+**Final-year Computer Science undergraduate** at **Manipal**.<br>
+I build scalable backends, real-time systems and LLM-powered products, and ship them to real users.
 
 > ### What I Do ?
 
 * Build scalable event-driven backends, real-time apps and LLM-based products with clean UI/UX.
 * Ship products to real users, from cloud infrastructure to native Mac apps.
-* Solve problems competitively and contribute to open source (OpenSRE).
+* Solve problems competitively and contribute to open source.
 
 
 > ### Research
@@ -45,7 +45,7 @@ Passionate about crafting seamless digital experiences and exploring modern tech
 * **[Boardlight](https://getboardlight.vercel.app)**: Mac app for teachers that turns recorded classes into notes and short reels.
 * **[VidFlow](https://vidflow-transcoder.vercel.app/)**: distributed video transcoding platform on AWS with a GPU path, 250+ users and 100+ stars.
 * **[SafeTrail](https://safetrail-app.vercel.app/)**: real-time emergency response platform with live location and voice-triggered SOS.
-* **[HyperRAG-X](https://github.com/ashishnanda19/HyperRAG-X)**: hybrid RAG platform with a multi-agent LangGraph pipeline. Dell Ideathon winner.
+* **[HyperRAG-X](https://github.com/ashishnanda19/HyperRAG-X)**: hybrid RAG platform with a multi-agent LangGraph pipeline.
 * **[Prism](https://github.com/ashishnanda19/Prism)**: multi-threaded deep packet inspection engine in C++ that identifies apps from TLS SNI and blocks traffic by rules.
 * **[VectorForge](https://github.com/ashishnanda19/VectorForge)**: vector database built from scratch in C++ with HNSW and a RAG pipeline.
 
