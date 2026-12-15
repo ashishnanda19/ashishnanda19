@@ -81,14 +81,15 @@ const face = await faceGrid();
 const specs = []; // {id, build(theme), width, href?}
 const add = (id, build, width, href) => specs.push({ id, build, width, href });
 add('header', (t) => K.header(cfg, t, face), '100%');
+add('intro', (t) => K.intro(cfg, t), '100%');
 add('about', (t) => K.about(cfg, t), '100%');
 add('stack', (t) => K.stack(cfg, t), '100%');
 add('stats', (t) => K.stats(cfg, t, data, sample), '49%');
 add('languages', (t) => K.languages(cfg, t, data, sample), '49%');
 add('streak', (t) => K.streak(cfg, t, data, sample), '100%');
 add('projects-heading', (t) => K.projectsHeading(cfg, t), '100%');
-cfg.projects.slice(0, 4).forEach((p, i) => add(`project-${i + 1}`, (t) => K.project(cfg, t, p, i), '49%', p.url));
-cfg.links.slice(0, 4).forEach((l, i) => add(`link-${i + 1}`, (t) => K.link(cfg, t, l, i), '23%', l.url));
+cfg.projects.slice(0, 8).forEach((p, i) => add(`project-${i + 1}`, (t) => K.project(cfg, t, p, i), '49%', p.url));
+cfg.links.slice(0, 12).forEach((l, i) => add(`link-${i + 1}`, (t) => K.link(cfg, t, l, i), '23%', l.url));
 add('footer', (t) => K.footer(cfg, t), '100%');
 
 const outDir = path.join(here, 'cards');

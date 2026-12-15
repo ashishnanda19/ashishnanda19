@@ -51,6 +51,29 @@ export function header(cfg, t, face) {
   return c;
 }
 
+/* ============ 1b. Intro ============ */
+export function intro(cfg, t) {
+  const i = cfg.intro, doing = i.doing.slice(0, 5);
+  const h = 286 + doing.length * 38;
+  const c = new Card({ id: 'intro', w: 1280, h, theme: t, T: 11,
+    alt: `${i.greeting} ${i.headline}. ${i.tagline} What I do: ${doing.join(' ')}` });
+  c.add(c.text(40, 84, i.greeting, { size: 44, weight: 700, fill: accent(t), cls: c.a('fade', 0.2) }));
+  c.add(c.text(40, 132, i.headline, { size: 24, weight: 700, cls: c.a('fade', 0.5) }));
+  wrap(i.tagline, 100, 2).forEach((l, k) => c.add(c.text(40, 168 + k * 28, l, { size: 20, fill: t.muted, cls: c.a('fade', 0.7 + k * 0.1) })));
+  c.add(c.text(40, 236, '> What I do ?', { size: 24, weight: 700, fill: accent(t), cls: c.a('fade', 1.0) }));
+  doing.forEach((d, k) => {
+    const y = 280 + k * 38, dl = 1.3 + k * 0.25;
+    c.add(c.rect(40, y - 14, 14, 14, t.ramp[k % 3 + 2], { rx: 3, cls: c.a('pop', dl) }));
+    c.add(c.text(70, y, trunc(d, 90), { size: 21, cls: c.a('fade', dl) }));
+  });
+  const r = rng(cfg.username + ':intro');
+  for (let a = 0; a < 4; a++) for (let b = 0; b < 12; b++) {
+    const u = r(), lvl = u < 0.3 ? 0 : u < 0.55 ? 1 : u < 0.78 ? 2 : u < 0.92 ? 3 : 4;
+    c.add(c.rect(1280 - 40 - 12 * 24 + b * 24, 28 + a * 24, 20, 20, t.ramp[lvl], { rx: 4, cls: c.a('pop', 0.3 + (a + b) * 0.07) }));
+  }
+  return c;
+}
+
 /* ============ 2. About (git log --graph) ============ */
 export function about(cfg, t) {
   const items = cfg.about.slice(0, 6);
@@ -81,7 +104,7 @@ export function about(cfg, t) {
 
 /* ============ 3. Stack ============ */
 export function stack(cfg, t) {
-  const items = cfg.stack.slice(0, 16);
+  const items = cfg.stack.slice(0, 32);
   const rows = Math.ceil(items.length / 8), TW = 139, G = 12, X0 = 40, Y0 = 92;
   const h = Y0 + rows * TW + (rows - 1) * G + 40;
   const c = new Card({ id: 'stack', w: 1280, h, theme: t, T: 13,
@@ -247,7 +270,7 @@ export function project(cfg, t, p, i) {
   const c = new Card({ id: `project-${i + 1}`, w: W, h: H, theme: t, T: 10,
     alt: `${p.name}: ${p.description} Language: ${p.language}. Tags: ${p.tags.join(', ')}.` });
   const d0 = 0.2 + i * 0.1;
-  c.add(c.text(36, 66, trunc(p.name, 24), { size: 26, weight: 700, fill: accent(t), cls: c.a('fade', d0) }));
+  c.add(c.text(36, 66, trunc(p.title || p.name, 24), { size: 26, weight: 700, fill: accent(t), cls: c.a('fade', d0) }));
   const r = rng(cfg.username + ':' + p.name);
   for (let y = 0; y < 3; y++) for (let x = 0; x < 6; x++) {
     const u = r(), lvl = u < 0.35 ? 0 : u < 0.6 ? 1 : u < 0.8 ? 2 : u < 0.93 ? 3 : 4;

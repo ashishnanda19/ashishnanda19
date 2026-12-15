@@ -29,14 +29,6 @@
   ],
   "stack": [
     {
-      "name": "JavaScript",
-      "icon": "javascript"
-    },
-    {
-      "name": "Python",
-      "icon": "python"
-    },
-    {
       "name": "C++",
       "icon": "cplusplus"
     },
@@ -45,8 +37,28 @@
       "icon": "openjdk"
     },
     {
-      "name": "SQL",
-      "icon": "database"
+      "name": "Python",
+      "icon": "python"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "javascript"
+    },
+    {
+      "name": "React",
+      "icon": "react"
+    },
+    {
+      "name": "HTML",
+      "icon": "html5"
+    },
+    {
+      "name": "CSS",
+      "icon": "css"
+    },
+    {
+      "name": "Tailwind",
+      "icon": "tailwindcss"
     },
     {
       "name": "Node.js",
@@ -57,32 +69,68 @@
       "icon": "express"
     },
     {
-      "name": "FastAPI",
-      "icon": "fastapi"
-    },
-    {
-      "name": "React",
-      "icon": "react"
-    },
-    {
-      "name": "PostgreSQL",
-      "icon": "postgresql"
-    },
-    {
       "name": "MongoDB",
       "icon": "mongodb"
     },
     {
-      "name": "Redis",
-      "icon": "redis"
+      "name": "MySQL",
+      "icon": "mysql"
+    },
+    {
+      "name": "Postman",
+      "icon": "postman"
+    },
+    {
+      "name": "Git",
+      "icon": "git"
+    },
+    {
+      "name": "Supabase",
+      "icon": "supabase"
+    },
+    {
+      "name": "Vercel",
+      "icon": "vercel"
+    },
+    {
+      "name": "Firebase",
+      "icon": "firebase"
+    },
+    {
+      "name": "Docker",
+      "icon": "docker"
     },
     {
       "name": "AWS",
       "icon": "cloud"
     },
     {
-      "name": "Docker",
-      "icon": "docker"
+      "name": "Redis",
+      "icon": "redis"
+    },
+    {
+      "name": "Jenkins",
+      "icon": "jenkins"
+    },
+    {
+      "name": "Selenium",
+      "icon": "selenium"
+    },
+    {
+      "name": "Arduino",
+      "icon": "arduino"
+    },
+    {
+      "name": "FastAPI",
+      "icon": "fastapi"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "postgresql"
+    },
+    {
+      "name": "SQL",
+      "icon": "database"
     },
     {
       "name": "LangChain",
@@ -95,25 +143,69 @@
   ],
   "projects": [
     {
-      "name": "VidFlow",
-      "url": "https://vidflow-transcoder.vercel.app/",
-      "description": "Distributed video transcoding with 360p to 1080p outputs. A CUDA path cut transcode time from 27s to 14s.",
+      "name": "Video-transcoder",
+      "url": "https://github.com/ashishnanda19/Video-transcoder",
+      "description": "Scalable event-driven transcoding pipeline on AWS and Redis. A CUDA path cut transcode time from 27s to 14s.",
       "language": "JavaScript",
       "tags": [
-        "AWS",
-        "event-driven",
-        "docker"
+        "aws",
+        "redis",
+        "event-driven"
       ]
     },
     {
-      "name": "SafeTrail",
+      "name": "DiffLoom",
+      "url": "https://github.com/ashishnanda19/DiffLoom",
+      "description": "macOS menu bar app that gathers what your Claude Code and Codex sessions changed into one review.",
+      "language": "Swift",
+      "tags": [
+        "macos",
+        "claude-code",
+        "codex"
+      ]
+    },
+    {
+      "name": "BoardLight",
+      "url": "https://github.com/ashishnanda19/BoardLight",
+      "description": "Mac app that records a class and turns it into study notes and short vertical reels, with Hinglish, Hindi or English captions.",
+      "language": "Swift",
+      "tags": [
+        "macos",
+        "notes",
+        "reels"
+      ]
+    },
+    {
+      "name": "Safe_Trail",
       "url": "https://github.com/ashishnanda19/Safe_Trail",
-      "description": "Real-time emergency response with live location under 200ms and voice-triggered SOS.",
+      "description": "Real-time emergency response platform bridging victims, their personal guardians and professional emergency services.",
       "language": "JavaScript",
       "tags": [
         "socket.io",
-        "postgis",
-        "real-time"
+        "postgresql",
+        "redis"
+      ]
+    },
+    {
+      "name": "HyperRAG-X",
+      "url": "https://github.com/ashishnanda19/HyperRAG-X",
+      "description": "Enterprise-grade hybrid RAG platform using multi-agent orchestration and combined vector, graph and memory storage.",
+      "language": "JavaScript",
+      "tags": [
+        "rag",
+        "multi-agent",
+        "graph"
+      ]
+    },
+    {
+      "name": "Prism",
+      "url": "https://github.com/ashishnanda19/Prism",
+      "description": "Splits an opaque packet stream into its components: flows, applications and verdicts, the way a glass prism splits light.",
+      "language": "C++",
+      "tags": [
+        "cpp",
+        "docker",
+        "prometheus"
       ]
     },
     {
@@ -128,7 +220,7 @@
       ]
     },
     {
-      "name": "Gas Detection",
+      "name": "Gas-detection-and-monitoring",
       "url": "https://github.com/ashishnanda19/Gas-detection-and-monitoring",
       "description": "Seven-sensor gas detection with a custom PyTorch transformer at about 98.5% accuracy and a live dashboard.",
       "language": "Python",
@@ -136,7 +228,8 @@
         "pytorch",
         "onnx",
         "iot"
-      ]
+      ],
+      "title": "Gas Detection"
     }
   ],
   "links": [
@@ -144,7 +237,7 @@
       "label": "LinkedIn",
       "handle": "in/ashishnanda19",
       "icon": "linkedin",
-      "url": "https://linkedin.com/in/ashishnanda19"
+      "url": "https://www.linkedin.com/in/ashishnanda19/"
     },
     {
       "label": "GitHub",
@@ -163,6 +256,42 @@
       "handle": "get in touch",
       "icon": "mail",
       "url": "mailto:ashish.nanda1902@gmail.com"
+    },
+    {
+      "label": "Instagram",
+      "handle": "@ashishh.json",
+      "icon": "instagram",
+      "url": "https://www.instagram.com/ashishh.json/"
+    },
+    {
+      "label": "YouTube",
+      "handle": "@infernopunch",
+      "icon": "youtube",
+      "url": "https://www.youtube.com/@infernopunch"
+    },
+    {
+      "label": "X",
+      "handle": "@ashish19n",
+      "icon": "x",
+      "url": "https://x.com/ashish19n"
+    },
+    {
+      "label": "LeetCode",
+      "handle": "ashishnanda19",
+      "icon": "leetcode",
+      "url": "https://www.leetcode.com/ashishnanda19"
+    },
+    {
+      "label": "CodeChef",
+      "handle": "ashishnanda19",
+      "icon": "codechef",
+      "url": "https://www.codechef.com/users/ashishnanda19"
+    },
+    {
+      "label": "Buy me a chai",
+      "handle": "support my work",
+      "icon": "buymeacoffee",
+      "url": "https://buymeachai.ezee.li/ashishnanda19"
     }
   ],
   "colors": {
@@ -192,5 +321,15 @@
         "#FF5A5E"
       ]
     }
+  },
+  "intro": {
+    "greeting": "Hey there! I'm Ashish :)",
+    "headline": "Computer Science Undergraduate from India",
+    "tagline": "Passionate about crafting seamless digital experiences and exploring modern tech trends.",
+    "doing": [
+      "Build meaningful & responsive web apps with clean UI/UX.",
+      "Work across the stack using modern tools and frameworks.",
+      "Learn, create, and share ideas that inspire innovation."
+    ]
   }
 }
