@@ -1,0 +1,196 @@
+{
+  "username": "ashishnanda19",
+  "name": "ASHISH",
+  "role": "Full-stack and backend developer building event-driven systems, LLM products and Mac apps.",
+  "location": "Jaipur, India",
+  "photo": "profile/photo.jpg",
+  "photoCrop": {
+    "x": 0.52,
+    "y": 0.3,
+    "size": 0.68
+  },
+  "about": [
+    {
+      "message": "Building Boardlight, a Mac app for teachers",
+      "date": "now"
+    },
+    {
+      "message": "Launched Diffloom, a macOS app for AI coding agents",
+      "date": "Dec 2026"
+    },
+    {
+      "message": "First open-source fix merged into OpenSRE (#7002)",
+      "date": "Nov 2026"
+    },
+    {
+      "message": "Started B.Tech CS at Manipal University Jaipur",
+      "date": "Aug 2023"
+    }
+  ],
+  "stack": [
+    {
+      "name": "JavaScript",
+      "icon": "javascript"
+    },
+    {
+      "name": "Python",
+      "icon": "python"
+    },
+    {
+      "name": "C++",
+      "icon": "cplusplus"
+    },
+    {
+      "name": "Java",
+      "icon": "openjdk"
+    },
+    {
+      "name": "SQL",
+      "icon": "database"
+    },
+    {
+      "name": "Node.js",
+      "icon": "nodedotjs"
+    },
+    {
+      "name": "Express",
+      "icon": "express"
+    },
+    {
+      "name": "FastAPI",
+      "icon": "fastapi"
+    },
+    {
+      "name": "React",
+      "icon": "react"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "postgresql"
+    },
+    {
+      "name": "MongoDB",
+      "icon": "mongodb"
+    },
+    {
+      "name": "Redis",
+      "icon": "redis"
+    },
+    {
+      "name": "AWS",
+      "icon": "cloud"
+    },
+    {
+      "name": "Docker",
+      "icon": "docker"
+    },
+    {
+      "name": "LangChain",
+      "icon": "langchain"
+    },
+    {
+      "name": "LangGraph",
+      "icon": "langgraph"
+    }
+  ],
+  "projects": [
+    {
+      "name": "VidFlow",
+      "url": "https://vidflow-transcoder.vercel.app/",
+      "description": "Distributed video transcoding with 360p to 1080p outputs. A CUDA path cut transcode time from 27s to 14s.",
+      "language": "JavaScript",
+      "tags": [
+        "AWS",
+        "event-driven",
+        "docker"
+      ]
+    },
+    {
+      "name": "SafeTrail",
+      "url": "https://github.com/ashishnanda19/Safe_Trail",
+      "description": "Real-time emergency response with live location under 200ms and voice-triggered SOS.",
+      "language": "JavaScript",
+      "tags": [
+        "socket.io",
+        "postgis",
+        "real-time"
+      ]
+    },
+    {
+      "name": "VectorForge",
+      "url": "https://github.com/ashishnanda19/VectorForge",
+      "description": "Vector database built from scratch with HNSW and KD-Tree indexes, plus a RAG pipeline on local models.",
+      "language": "C++",
+      "tags": [
+        "hnsw",
+        "vector-search",
+        "rag"
+      ]
+    },
+    {
+      "name": "Gas Detection",
+      "url": "https://github.com/ashishnanda19/Gas-detection-and-monitoring",
+      "description": "Seven-sensor gas detection with a custom PyTorch transformer at about 98.5% accuracy and a live dashboard.",
+      "language": "Python",
+      "tags": [
+        "pytorch",
+        "onnx",
+        "iot"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "LinkedIn",
+      "handle": "in/ashishnanda19",
+      "icon": "linkedin",
+      "url": "https://linkedin.com/in/ashishnanda19"
+    },
+    {
+      "label": "GitHub",
+      "handle": "ashishnanda19",
+      "icon": "github",
+      "url": "https://github.com/ashishnanda19"
+    },
+    {
+      "label": "Portfolio",
+      "handle": "ashishnanda.xyz",
+      "icon": "globe",
+      "url": "https://ashishnanda.xyz/"
+    },
+    {
+      "label": "Email",
+      "handle": "get in touch",
+      "icon": "mail",
+      "url": "mailto:ashish.nanda1902@gmail.com"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "muted": "#7A5E5A",
+      "ramp": [
+        "#F1E2DD",
+        "#F7C6BF",
+        "#F08A80",
+        "#E1141A",
+        "#9A0B10"
+      ]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "muted": "#A98F8B",
+      "ramp": [
+        "#24100F",
+        "#5A0D12",
+        "#9A1218",
+        "#E1141A",
+        "#FF5A5E"
+      ]
+    }
+  }
+}
