@@ -1,29 +1,193 @@
+<table>
+  <td>
+<p align="center">
+  <a href="https://github.com/ashishnanda19">
+    <img src="https://komarev.com/ghpvc/?username=ashishnanda19&style=for-the-badge&logo=github&logoColor=white&color=fe428e&labelColor=141321" />
+  </a>
+  <a href="https://github.com/ashishnanda19?tab=followers">
+    <img src="https://img.shields.io/badge/dynamic/json?color=fe428e&labelColor=141321&style=for-the-badge&label=Followers&query=%24.followers&url=https%3A%2F%2Fapi.github.com%2Fusers%2Fashishnanda19" />
+  </a>
+  <a href="https://github.com/ashishnanda19">
+    <img src="https://img.shields.io/github/stars/ashishnanda19?style=for-the-badge&logo=github&logoColor=white&color=fe428e&labelColor=141321" />
+  </a>
+</p>
+  </td>
+</table>
+<table>
+  <tr>
+    <td valign="top" width="60%">
+
+# Hey there! I'm **Ashish :)** 
+
+<!-- <img src="https://i.ibb.co/FLs3HL9K/giphy.gif" height="30px" width="30px"> -->
+
+**Computer Science Undergraduate** from **India**
+Passionate about crafting seamless digital experiences and exploring modern tech trends.
+
+> ### What I Do ?
+
+* Build meaningful & responsive web apps with clean UI/UX.
+* Work across the stack using modern tools and frameworks.
+* Learn, create, and share ideas that inspire innovation.
+
+
+> ### Tech Stack
+
+<p align="left">
+  <img 
+    src="https://skillicons.dev/icons?i=cpp,java,python,js,react,html,css,tailwind,nodejs,express,mongodb,mysql,postman,git,supabase,vercel,firebase,docker,aws,redis,jenkins,selenium,arduino&perline=9" 
+  />
+</p>
+
+
+> ### Connect with Me
+
+<p align="left">
+  
+  <!-- LinkedIn -->
+  <a href="https://www.linkedin.com/in/ashishnanda19/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="40"/>
+  </a>&nbsp;&nbsp;
+
+  <!-- YouTube -->
+  <a href="https://www.youtube.com/@infernopunch" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/7/75/YouTube_social_white_squircle_%282017%29.svg" width="40"/>
+  </a>&nbsp;&nbsp;
+
+ <!-- Gmail -->
+  <a href="mailto:ashish.nanda1902@gmail.com" target="_blank">
+    <img 
+      src="https://img.icons8.com/color/48/gmail-new.png"
+      width="45"
+      style="background-color:#ffffff; padding:8px; border-radius:10px;"
+    />
+  </a>&nbsp;&nbsp;
+
+  <!-- Instagram -->
+  <a href="https://www.instagram.com/ashishh.json/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=instagram" width="40"/>
+  </a>&nbsp;&nbsp;
+
+  <!-- X -->
+  <a href="https://x.com/ashish19n" target="_blank">
+    <img 
+      src="https://cdn.simpleicons.org/x/ffffff"
+      width="36"
+      style="background-color:#000000; padding:8px; border-radius:10px;"
+    />
+  </a>&nbsp;&nbsp;
+
+  <!-- LeetCode -->
+  <a href="https://www.leetcode.com/ashishnanda19" target="_blank">
+    <img 
+      src="https://cdn.simpleicons.org/leetcode/FFA116"
+      width="36"
+      style="background-color:#1e1e1e; padding:8px; border-radius:10px;"
+    />
+  </a>&nbsp;&nbsp;
+
+  <!-- CodeChef -->
+  <a href="https://www.codechef.com/users/ashishnanda19" target="_blank">
+    <img 
+      src="https://img.icons8.com/?size=100&id=vAtJFm3hwtQw&format=png&color=FFFFFF"
+      width="40"
+      style="background-color:#ffffff; padding:8px; border-radius:6px;"
+    />
+  </a>
+
+</p>
+
+> ### Support
+
+<p align="left">
+  <a href="https://buymeachai.ezee.li/ashishnanda19">
+    <img 
+      src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" 
+      alt="Buy Me A Chai" 
+      width="150"
+    />
+  </a>
+</p>
+
+</td>
+<td align="center" width="40%">
+
+<p align="center">
+  <img 
+    src="banner.gif" 
+    width="100%" 
+    alt="Profile Banner"
+  />
+</p>
+
+</td>
+  </tr>
+</table>
+
+<!--
+## Open Source
+
+**[OpenSRE](https://github.com/Tracer-Cloud/opensre)** (AI SRE agent for incident investigation)
+
+* Fixed a socket leak in the remote-sync layer: storage backends (S3, GCS, Azure, Vercel, Neon) never closed their network clients.
+* Added a `close()` to each backend with client-ownership tracking, plus an optional `SupportsClose` protocol so community providers keep working.
+* Wrote 16 regression tests covering every backend and the sync failure paths. [Merged PR](https://github.com/Tracer-Cloud/opensre/pull/7002)
+-->
+
+<!--
+
+> ### Languages Used
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ashishnanda19&theme=github_dark" />
+</p>
+
+-->
+
+
+<!--
+> ### GitHub Analytics
+
 <div align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" alt="ASHISH: Full-stack and backend developer building event-driven systems, LLM products and Mac apps., Jaipur, India. Profile photo drawn as a grid of squares next to the name in pixel letters." width="100%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/intro-dark.svg"><img src="profile/cards/intro-light.svg" alt="Hey there! I'm Ashish :) Computer Science Undergraduate from India. Passionate about crafting seamless digital experiences and exploring modern tech trends. What I do: Build meaningful &amp; responsive web apps with clean UI/UX. Work across the stack using modern tools and frameworks. Learn, create, and share ideas that inspire innovation." width="100%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" alt="About me as a git log graph, newest first: Building Boardlight, a Mac app for teachers (now); Launched Diffloom, a macOS app for AI coding agents (Dec 2026); First open-source fix merged into OpenSRE (#7002) (Nov 2026); Started B.Tech CS at Manipal University Jaipur (Aug 2023)" width="100%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" alt="Tech stack: C++, Java, Python, JavaScript, React, HTML, CSS, Tailwind, Node.js, Express, MongoDB, MySQL, Postman, Git, Supabase, Vercel, Firebase, Docker, AWS, Redis, Jenkins, Selenium, Arduino, FastAPI, PostgreSQL, SQL, LangChain, LangGraph" width="100%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="GitHub stats: 793 commits, 12 pull requests, 11 issues in the last 12 months; 124 stars and 36 repositories in total." width="49%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" alt="Top languages: TypeScript 39.1%, JavaScript 16.8%, Jupyter 11.6%, Swift 9.0%, C++ 6.7%, Other 16.8%." width="49%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" alt="Contribution graph for the last year. 849 contributions, current streak 1 days, longest streak 6 days." width="100%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg"><img src="profile/cards/projects-heading-light.svg" alt="Projects: a few things I have built. Click a card to open the repository." width="100%"></picture>
-<a href="https://github.com/ashishnanda19/Video-transcoder"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" alt="Video-transcoder: Scalable event-driven transcoding pipeline on AWS and Redis. A CUDA path cut transcode time from 27s to 14s. Language: JavaScript. Tags: aws, redis, event-driven." width="49%"></picture></a>
-<a href="https://github.com/ashishnanda19/DiffLoom"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" alt="DiffLoom: macOS menu bar app that gathers what your Claude Code and Codex sessions changed into one review. Language: Swift. Tags: macos, claude-code, codex." width="49%"></picture></a>
-<a href="https://github.com/ashishnanda19/BoardLight"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" alt="BoardLight: Mac app that records a class and turns it into study notes and short vertical reels, with Hinglish, Hindi or English captions. Language: Swift. Tags: macos, notes, reels." width="49%"></picture></a>
-<a href="https://github.com/ashishnanda19/Safe_Trail"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" alt="Safe_Trail: Real-time emergency response platform bridging victims, their personal guardians and professional emergency services. Language: JavaScript. Tags: socket.io, postgresql, redis." width="49%"></picture></a>
-<a href="https://github.com/ashishnanda19/HyperRAG-X"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-5-dark.svg"><img src="profile/cards/project-5-light.svg" alt="HyperRAG-X: Enterprise-grade hybrid RAG platform using multi-agent orchestration and combined vector, graph and memory storage. Language: JavaScript. Tags: rag, multi-agent, graph." width="49%"></picture></a>
-<a href="https://github.com/ashishnanda19/Prism"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-6-dark.svg"><img src="profile/cards/project-6-light.svg" alt="Prism: Splits an opaque packet stream into its components: flows, applications and verdicts, the way a glass prism splits light. Language: C++. Tags: cpp, docker, prometheus." width="49%"></picture></a>
-<a href="https://github.com/ashishnanda19/VectorForge"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-7-dark.svg"><img src="profile/cards/project-7-light.svg" alt="VectorForge: Vector database built from scratch with HNSW and KD-Tree indexes, plus a RAG pipeline on local models. Language: C++. Tags: hnsw, vector-search, rag." width="49%"></picture></a>
-<a href="https://github.com/ashishnanda19/Gas-detection-and-monitoring"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-8-dark.svg"><img src="profile/cards/project-8-light.svg" alt="Gas-detection-and-monitoring: Seven-sensor gas detection with a custom PyTorch transformer at about 98.5% accuracy and a live dashboard. Language: Python. Tags: pytorch, onnx, iot." width="49%"></picture></a>
-<a href="https://www.linkedin.com/in/ashishnanda19/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img src="profile/cards/link-1-light.svg" alt="LinkedIn: in/ashishnanda19" width="23%"></picture></a>
-<a href="https://github.com/ashishnanda19"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img src="profile/cards/link-2-light.svg" alt="GitHub: ashishnanda19" width="23%"></picture></a>
-<a href="https://ashishnanda.xyz/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><img src="profile/cards/link-3-light.svg" alt="Portfolio: ashishnanda.xyz" width="23%"></picture></a>
-<a href="mailto:ashish.nanda1902@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg"><img src="profile/cards/link-4-light.svg" alt="Email: get in touch" width="23%"></picture></a>
-<a href="https://www.instagram.com/ashishh.json/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-5-dark.svg"><img src="profile/cards/link-5-light.svg" alt="Instagram: @ashishh.json" width="23%"></picture></a>
-<a href="https://www.youtube.com/@infernopunch"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-6-dark.svg"><img src="profile/cards/link-6-light.svg" alt="YouTube: @infernopunch" width="23%"></picture></a>
-<a href="https://x.com/ashish19n"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-7-dark.svg"><img src="profile/cards/link-7-light.svg" alt="X: @ashish19n" width="23%"></picture></a>
-<a href="https://www.leetcode.com/ashishnanda19"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-8-dark.svg"><img src="profile/cards/link-8-light.svg" alt="LeetCode: ashishnanda19" width="23%"></picture></a>
-<a href="https://www.codechef.com/users/ashishnanda19"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-9-dark.svg"><img src="profile/cards/link-9-light.svg" alt="CodeChef: ashishnanda19" width="23%"></picture></a>
-<a href="https://buymeachai.ezee.li/ashishnanda19"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-10-dark.svg"><img src="profile/cards/link-10-light.svg" alt="Buy me a chai: support my work" width="23%"></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" alt="git push origin main: Everything up-to-date." width="100%"></picture>
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=ashishnanda19&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
 </div>
+
+-->
+<!--
+
+> ### Contribution Graph
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ashishnanda19&theme=radical" />
+</p>
+
+---
+
+<p align="center">
+Thanks for stopping by! Feel free to explore my projects, star ⭐ what you like, or reach out if you want to collaborate.
+</p>
+
+-->
+
+<!--
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212744287-14f66c13-5458-40dc-9244-8ff533fc8f4a.gif" alt="Bottom Line" width="100%" />
+</div>
+
+<!--
+
+##  GitHub Analytics
+
+<div align="center">
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=ashishnanda19&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+</div>
+
+
+
+## Contribution Graph
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ashishnanda19&theme=radical" />
+</p>
+
