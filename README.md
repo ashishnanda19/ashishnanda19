@@ -26,9 +26,28 @@ Passionate about crafting seamless digital experiences and exploring modern tech
 
 > ### What I Do ?
 
-* Build meaningful & responsive web apps with clean UI/UX.
-* Work across the stack using modern tools and frameworks.
-* Learn, create, and share ideas that inspire innovation.
+* Build scalable event-driven backends, real-time apps and LLM-based products with clean UI/UX.
+* Ship products to real users, from cloud infrastructure to native Mac apps.
+* Solve problems competitively and contribute to open source (OpenSRE).
+
+
+> ### Research
+
+**Research Intern, IIT BHU** (Dec 2025 - May 2026)
+
+* Built a MILP optimization model in Gurobi for MSME supply chains.
+* Achieved 5.1% lower cost and 33% lower emissions.
+
+
+> ### What I've Built
+
+* **[Diffloom](https://diffloom.co.in)**: macOS menu bar app that groups and risk-flags changes from Claude Code and Codex sessions into one review.
+* **[Boardlight](https://getboardlight.vercel.app)**: Mac app for teachers that turns recorded classes into notes and short reels.
+* **[VidFlow](https://vidflow-transcoder.vercel.app/)**: distributed video transcoding platform on AWS with a GPU path, 250+ users and 100+ stars.
+* **[SafeTrail](https://safetrail-app.vercel.app/)**: real-time emergency response platform with live location and voice-triggered SOS.
+* **[HyperRAG-X](https://github.com/ashishnanda19/HyperRAG-X)**: hybrid RAG platform with a multi-agent LangGraph pipeline. Dell Ideathon winner.
+* **[Prism](https://github.com/ashishnanda19/Prism)**: multi-threaded deep packet inspection engine in C++ that identifies apps from TLS SNI and blocks traffic by rules.
+* **[VectorForge](https://github.com/ashishnanda19/VectorForge)**: vector database built from scratch in C++ with HNSW and a RAG pipeline.
 
 
 > ### Tech Stack
@@ -190,4 +209,3 @@ Thanks for stopping by! Feel free to explore my projects, star ⭐ what you like
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ashishnanda19&theme=radical" />
 </p>
-
