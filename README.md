@@ -35,7 +35,7 @@ Passionate about crafting seamless digital experiences and exploring modern tech
 
 <p align="left">
   <img 
-    src="https://skillicons.dev/icons?i=cpp,java,python,js,react,html,css,tailwind,nodejs,express,mongodb,mysql,postman,git,supabase,vercel,firebase,docker,aws,redis,jenkins,selenium,arduino&perline=9" 
+    src="https://skillicons.dev/icons?i=cpp,java,python,js,react,html,css,tailwind,nodejs,express,mongodb,mysql,postman,git,supabase,vercel,firebase,docker,kubernetes,aws,redis,jenkins,selenium,arduino,swift&perline=9" 
   />
 </p>
 
