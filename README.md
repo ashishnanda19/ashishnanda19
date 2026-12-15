@@ -15,7 +15,7 @@
 </table>
 <table>
   <tr>
-    <td valign="top" width="60%">
+    <td valign="top">
 
 # Hey there! I'm **Ashish :)** 
 
@@ -126,17 +126,6 @@ Passionate about crafting seamless digital experiences and exploring modern tech
       width="150"
     />
   </a>
-</p>
-
-</td>
-<td align="center" width="40%">
-
-<p align="center">
-  <img 
-    src="banner.gif" 
-    width="100%" 
-    alt="Profile Banner"
-  />
 </p>
 
 </td>
