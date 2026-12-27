@@ -41,6 +41,7 @@ I build scalable backends, real-time systems and LLM-powered products, and ship 
 
 > ### What I've Built
 
+* **[changehop](https://www.changehop.com)**: An open-source macOS app and CLI where AI coding agents share project memory, hand work to each other, fix failing tests and warn you before a change breaks something.**"Give your AI agents a task and go rest"**
 * **[Diffloom](https://diffloom.co.in)**: A macOS app that groups and risk-flags changes from Claude Code and Codex sessions into one review.
 * **[Boardlight](https://getboardlight.vercel.app)**: A macOS app for teachers that turns recorded classes into notes and short reels.
 * **[VidFlow](https://vidflow-transcoder.vercel.app/)**: distributed video transcoding platform on AWS with a GPU path, 250+ users and 100+ stars.
