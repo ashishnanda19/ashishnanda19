@@ -42,8 +42,8 @@ I build scalable backends, real-time systems and LLM-powered products, and ship 
 > ### What I've Built
 
 * **[changehop](https://www.changehop.com)**: A macOS app and CLI where your coding agents hand off work, run tests and fix what fails.
-* **[Diffloom](https://diffloom.co.in)**: macOS app that groups and risk-flags changes from Claude Code and Codex sessions into one review.
-* **[Boardlight](https://getboardlight.vercel.app)**: macOS app for teachers that turns recorded classes into notes and short reels.
+* **[Diffloom](https://diffloom.co.in)**: A macOS app that groups and risk-flags changes from Claude Code and Codex sessions into one review.
+* **[Boardlight](https://getboardlight.vercel.app)**: A macOS app for teachers that turns recorded classes into notes and short reels.
 * **[VidFlow](https://vidflow-transcoder.vercel.app/)**: distributed video transcoding platform on AWS with a GPU path, 250+ users and 100+ stars.
 * **[SafeTrail](https://safetrail-app.vercel.app/)**: real-time emergency response platform with live location and voice-triggered SOS.
 * **[HyperRAG-X](https://github.com/ashishnanda19/HyperRAG-X)**: hybrid RAG platform with a multi-agent LangGraph pipeline.
