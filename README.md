@@ -47,7 +47,7 @@ I build scalable backends, real-time systems and LLM-powered products, and ship 
 * **[VidFlow](https://vidflow-transcoder.vercel.app/)**: distributed video transcoding platform on AWS with a GPU path, 250+ users and 100+ stars.
 * **[SafeTrail](https://safetrail-app.vercel.app/)**: real-time emergency response platform with live location and voice-triggered SOS.
 * **[HyperRAG-X](https://github.com/ashishnanda19/HyperRAG-X)**: hybrid RAG platform with a multi-agent LangGraph pipeline.
-* **[Prism](https://github.com/ashishnanda19/Prism)**: multi-threaded deep packet inspection engine in C++ that identifies apps from TLS SNI and blocks traffic by rules.
+* **[Prism](https://github.com/ashishnanda19/Prism)**: multi-threaded DPI engine in C++ that identifies apps from TLS SNI and blocks traffic by rules.
 * **[VectorForge](https://github.com/ashishnanda19/VectorForge)**: vector database built from scratch in C++ with HNSW and a RAG pipeline.
 
 
